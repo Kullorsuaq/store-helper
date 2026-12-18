@@ -1,0 +1,7 @@
+{
+  "name": "store-helper",
+  "owner": { "name": "Kullorsuaq" },
+  "plugins": [
+    { "name": "store-helper", "source": "./", "description": "알바생 질문 대리 답변, 인스타 초안, 오늘의 운영사항을 카카오톡으로 보내 주는 매장 운영 도우미" }
+  ]
+}
